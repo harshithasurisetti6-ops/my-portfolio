@@ -4,7 +4,7 @@ PDF Generator for Surisetti Harshitha's Resume.
 import os
 
 class SimplePDF:
-    def __init__(self, filename="public/Navya_Ramani_Resume.pdf", page_width=595.28, page_height=841.89):
+    def __init__(self, filename="public/Harshitha_Surisetti_Resume.pdf", page_width=595.28, page_height=841.89):
         self.filename = filename
         self.width = page_width
         self.height = page_height
@@ -213,6 +213,5 @@ def generate_resume(output_path):
     pdf.build()
 
 if __name__ == "__main__":
-    generate_resume("public/Navya_Ramani_Resume.pdf")
     generate_resume("public/Harshitha_Surisetti_Resume.pdf")
     generate_resume("public/resume.pdf")

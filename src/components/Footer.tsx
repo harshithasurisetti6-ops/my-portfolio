@@ -71,7 +71,7 @@ export const Footer: React.FC = () => {
       </div>
 
       <div className="max-w-7xl mx-auto mt-8 pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 font-mono gap-3">
-        <p>© {new Date().getFullYear()} Navya Ramani. All rights reserved.</p>
+        <p>© {new Date().getFullYear()} {PORTFOLIO_DATA.personal.fullName}. All rights reserved.</p>
         <p className="flex items-center gap-1">
           <span>Crafted with</span>
           <Heart className="w-3.5 h-3.5 text-pink-500 fill-pink-500" />

@@ -96,7 +96,6 @@ export const PORTFOLIO_DATA = {
     ],
     avatarUrl: "/harshitha-photo.jpg",
     resumeUrl: "/Harshitha_Surisetti_Resume.pdf",
-    altResumeUrl: "/Navya_Ramani_Resume.pdf",
     location: "Andhra Pradesh, India",
     email: "harshithasurisetti6@gmail.com",
     phone: "+91 9347202581",
