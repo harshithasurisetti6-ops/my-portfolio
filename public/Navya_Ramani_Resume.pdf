@@ -1,0 +1,180 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 7056 >>
+stream
+0.040 0.060 0.120 rg
+0.00 725.00 595.28 117.00 re f
+0.000 0.850 0.950 rg
+0.00 721.00 595.28 4.00 re f
+1.000 1.000 1.000 rg
+BT /F2 23.00 Tf 36.00 794.00 Td (SURISETTI HARSHITHA) Tj ET
+0.000 0.880 1.000 rg
+BT /F2 10.50 Tf 36.00 774.00 Td (AI Developer | Data Scientist | Cloud & GenAI Specialist) Tj ET
+0.850 0.900 0.950 rg
+BT /F1 8.50 Tf 36.00 752.00 Td (Email: harshithasurisetti6@gmail.com   |   Mobile: +91 9347202581   |   Andhra Pradesh, India) Tj ET
+0.850 0.900 0.950 rg
+BT /F1 8.50 Tf 36.00 738.00 Td (LinkedIn: linkedin.com/in/harshitha-surisetti   |   GitHub: github.com/harshithasurisetti6-ops) Tj ET
+0.060 0.120 0.240 rg
+36.00 699.00 523.00 17.00 re f
+0.000 0.750 0.950 rg
+36.00 699.00 4.00 17.00 re f
+1.000 1.000 1.000 rg
+BT /F2 10.00 Tf 46.00 704.00 Td (TECHNICAL SKILLS) Tj ET
+0.100 0.150 0.250 rg
+BT /F2 8.50 Tf 40.00 684.00 Td (-  Languages: ) Tj ET
+0.250 0.300 0.350 rg
+BT /F1 8.50 Tf 155.00 684.00 Td (Python, Java, JavaScript, SQL, C, C++) Tj ET
+0.100 0.150 0.250 rg
+BT /F2 8.50 Tf 40.00 672.00 Td (-  ML / AI: ) Tj ET
+0.250 0.300 0.350 rg
+BT /F1 8.50 Tf 155.00 672.00 Td (Supervised ML, XGBoost, LSTM, Scikit-Learn, PyTorch / TF) Tj ET
+0.100 0.150 0.250 rg
+BT /F2 8.50 Tf 40.00 660.00 Td (-  GenAI: ) Tj ET
+0.250 0.300 0.350 rg
+BT /F1 8.50 Tf 155.00 660.00 Td (LLMs, Prompt Engineering, AI Agents, Gemini API) Tj ET
+0.100 0.150 0.250 rg
+BT /F2 8.50 Tf 40.00 648.00 Td (-  Cloud: ) Tj ET
+0.250 0.300 0.350 rg
+BT /F1 8.50 Tf 155.00 648.00 Td (Azure \(ADF, Databricks, ML, Storage\), AWS \(EC2, Lambda, S3\)) Tj ET
+0.100 0.150 0.250 rg
+BT /F2 8.50 Tf 40.00 636.00 Td (-  Data Engineering: ) Tj ET
+0.250 0.300 0.350 rg
+BT /F1 8.50 Tf 155.00 636.00 Td (PySpark, ETL, Delta Lake) Tj ET
+0.100 0.150 0.250 rg
+BT /F2 8.50 Tf 40.00 624.00 Td (-  Tools & Soft Skills: ) Tj ET
+0.250 0.300 0.350 rg
+BT /F1 8.50 Tf 155.00 624.00 Td (Git / GitHub, Docker, Power BI, VS Code | Adaptability, Collaboration, Communication) Tj ET
+0.060 0.120 0.240 rg
+36.00 605.00 523.00 17.00 re f
+0.000 0.750 0.950 rg
+36.00 605.00 4.00 17.00 re f
+1.000 1.000 1.000 rg
+BT /F2 10.00 Tf 46.00 610.00 Td (INTERNSHIP EXPERIENCE) Tj ET
+0.050 0.150 0.300 rg
+BT /F2 9.50 Tf 40.00 590.00 Td (Futurense Technology) Tj ET
+0.300 0.350 0.400 rg
+BT /F3 9.00 Tf 190.00 590.00 Td (Business Analyst Intern) Tj ET
+0.400 0.450 0.500 rg
+BT /F1 8.50 Tf 470.00 590.00 Td (Jun 26 - Aug 26) Tj ET
+0.250 0.300 0.350 rg
+BT /F1 8.50 Tf 48.00 577.00 Td (-  Collaborated with a cross-functional team to analyze 5+ business datasets and derive key insights.) Tj ET
+0.250 0.300 0.350 rg
+BT /F1 8.50 Tf 48.00 565.50 Td (-  Executed data cleaning, feature engineering, and exploratory analysis to enhance model readiness.) Tj ET
+0.250 0.300 0.350 rg
+BT /F1 8.50 Tf 48.00 554.00 Td (-  Uncovered customer behaviour patterns and operational inefficiencies to guide strategic actions.) Tj ET
+0.060 0.120 0.240 rg
+36.00 535.50 523.00 17.00 re f
+0.000 0.750 0.950 rg
+36.00 535.50 4.00 17.00 re f
+1.000 1.000 1.000 rg
+BT /F2 10.00 Tf 46.00 540.50 Td (FEATURED PROJECTS) Tj ET
+0.050 0.150 0.300 rg
+BT /F2 9.50 Tf 40.00 520.50 Td (AI Health Prediction System) Tj ET
+0.000 0.450 0.700 rg
+BT /F3 8.00 Tf 210.00 520.50 Td (Python, AWS Lambda & EC2, Scikit-learn, Pandas, React | Apr 26) Tj ET
+0.250 0.300 0.350 rg
+BT /F1 8.50 Tf 48.00 509.50 Td (- Engineered a Random Forest-based health risk model using SMOTE, feature engineering, and categorical encoding.) Tj ET
+0.250 0.300 0.350 rg
+BT /F1 8.50 Tf 48.00 498.50 Td (- Deployed the model on AWS Lambda and integrated it into a React web app for real-time risk predictions.) Tj ET
+0.250 0.300 0.350 rg
+BT /F1 8.50 Tf 48.00 487.50 Td (- Implemented SHAP explainability and leveraged Generative AI to generate personalized health reports.) Tj ET
+0.050 0.150 0.300 rg
+BT /F2 9.50 Tf 40.00 474.50 Td (Zomato Clone Application) Tj ET
+0.000 0.450 0.700 rg
+BT /F3 8.00 Tf 260.00 474.50 Td (Python, MySQL, Tkinter, mysql-connector | Jul 26) Tj ET
+0.250 0.300 0.350 rg
+BT /F1 8.50 Tf 48.00 463.50 Td (- Developed a Zomato-style desktop app using Python and MySQL, replicating core platform functions.) Tj ET
+0.250 0.300 0.350 rg
+BT /F1 8.50 Tf 48.00 452.50 Td (- Built a secure backend with mysql-connector for authentication, profile management, and data handling.) Tj ET
+0.250 0.300 0.350 rg
+BT /F1 8.50 Tf 48.00 441.50 Td (- Simulated 100+ order transactions to validate system logic, data integrity, and workflow efficiency.) Tj ET
+0.050 0.150 0.300 rg
+BT /F2 9.50 Tf 40.00 428.50 Td (Azure Cloud Infrastructure Deployment) Tj ET
+0.000 0.450 0.700 rg
+BT /F3 8.00 Tf 245.00 428.50 Td (Microsoft Azure, Virtual Machines, Linux, SSH | Jan 26) Tj ET
+0.250 0.300 0.350 rg
+BT /F1 8.50 Tf 48.00 417.50 Td (- Deployed an Azure Virtual Machine and configured cloud infrastructure for application hosting.) Tj ET
+0.250 0.300 0.350 rg
+BT /F1 8.50 Tf 48.00 406.50 Td (- Implemented networking and security using Virtual Networks and Network Security Groups.) Tj ET
+0.250 0.300 0.350 rg
+BT /F1 8.50 Tf 48.00 395.50 Td (- Configured a web server on the VM to demonstrate cloud-based application deployment.) Tj ET
+0.060 0.120 0.240 rg
+36.00 377.50 523.00 17.00 re f
+0.000 0.750 0.950 rg
+36.00 377.50 4.00 17.00 re f
+1.000 1.000 1.000 rg
+BT /F2 10.00 Tf 46.00 382.50 Td (CERTIFICATIONS & ACHIEVEMENTS) Tj ET
+0.000 0.450 0.700 rg
+BT /F2 9.00 Tf 40.00 362.50 Td (CERTIFICATIONS) Tj ET
+0.250 0.300 0.350 rg
+BT /F1 8.50 Tf 40.00 351.50 Td (- Professional Data Science | Oracle \(Oct 25\)) Tj ET
+0.250 0.300 0.350 rg
+BT /F1 8.50 Tf 40.00 340.50 Td (- SQL \(Intermediate\) | HackerRank \(Sep 25\)) Tj ET
+0.250 0.300 0.350 rg
+BT /F1 8.50 Tf 40.00 329.50 Td (- DP-900: Azure Data Fundamentals | Microsoft \(Dec 25\)) Tj ET
+0.000 0.450 0.700 rg
+BT /F2 9.00 Tf 300.00 362.50 Td (ACHIEVEMENTS) Tj ET
+0.250 0.300 0.350 rg
+BT /F1 8.00 Tf 300.00 351.50 Td (- Gained extensive hands-on experience with Python, SQL, and data visualization.) Tj ET
+0.250 0.300 0.350 rg
+BT /F1 8.00 Tf 300.00 340.50 Td (- Engineered end-to-end cloud and ML deployment pipelines on AWS & Azure.) Tj ET
+0.060 0.120 0.240 rg
+36.00 309.50 523.00 17.00 re f
+0.000 0.750 0.950 rg
+36.00 309.50 4.00 17.00 re f
+1.000 1.000 1.000 rg
+BT /F2 10.00 Tf 46.00 314.50 Td (EDUCATION) Tj ET
+0.100 0.150 0.250 rg
+BT /F2 9.00 Tf 40.00 294.50 Td (Lovely Professional University) Tj ET
+0.300 0.350 0.400 rg
+BT /F1 8.50 Tf 210.00 294.50 Td (B.Tech in Computer Science and Engineering | CGPA: 5.2) Tj ET
+0.400 0.450 0.500 rg
+BT /F3 8.00 Tf 400.00 294.50 Td (Aug 25 - Present | Phagwara, Punjab) Tj ET
+0.100 0.150 0.250 rg
+BT /F2 9.00 Tf 40.00 282.50 Td (Narayana Jr. College) Tj ET
+0.300 0.350 0.400 rg
+BT /F1 8.50 Tf 210.00 282.50 Td (Intermediate | Percentage: 90%) Tj ET
+0.400 0.450 0.500 rg
+BT /F3 8.00 Tf 400.00 282.50 Td (Jun 24 - Mar 25 | Vishakapatnam, AP) Tj ET
+0.100 0.150 0.250 rg
+BT /F2 9.00 Tf 40.00 270.50 Td (Bondapalli High School) Tj ET
+0.300 0.350 0.400 rg
+BT /F1 8.50 Tf 210.00 270.50 Td (Matriculation | Percentage: 92%) Tj ET
+0.400 0.450 0.500 rg
+BT /F3 8.00 Tf 400.00 270.50 Td (Jun 22 - Mar 23 | Vizianagaram, AP) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000273 00000 n 
+0000007381 00000 n 
+0000007478 00000 n 
+0000007580 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+7685
+%%EOF
